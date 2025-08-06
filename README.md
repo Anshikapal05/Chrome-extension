@@ -1,5 +1,13 @@
 # 🚀 Productivity Tracker Chrome Extension
 
+### Company: CODTECH IT SOLUTIONS  
+### Intern Name: ANSHIKA PAL 
+### Intern ID: CT04DH2443 
+### Domain: Full Stack Development
+### Duration: 4 Weeks  
+### Mentor: Neela Santosh  
+---
+## Task Description
 A Chrome Extension that tracks the time you spend on different websites and provides **productivity analytics** using interactive charts.  
 The extension classifies websites as **Productive**, **Unproductive**, or **Neutral**, and generates a **weekly productivity score**.
 
