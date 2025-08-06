@@ -35,13 +35,24 @@ app.get("/api/stats/today", async (req, res) => {
     const today = new Date();
     today.setHours(0, 0, 0, 0);
 
+    function getBaseDomain(hostname) {
+        const parts = hostname.split('.');
+        if (parts.length > 2) {
+            return parts.slice(parts.length - 2).join('.');
+        }
+        return hostname;
+    }
+
     try {
         const records = await Record.find({ date: { $gte: today } });
         const stats = {};
+
         records.forEach(r => {
-            if (!stats[r.domain]) stats[r.domain] = 0;
-            stats[r.domain] += r.duration;
+            const domain = getBaseDomain(r.domain);
+            if (!stats[domain]) stats[domain] = 0;
+            stats[domain] += r.duration;
         });
+
         res.json(stats);
     } catch (err) {
         console.error(err);

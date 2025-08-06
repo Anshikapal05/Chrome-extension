@@ -27,7 +27,7 @@
   ],
   "web_accessible_resources": [
     {
-      "resources": ["../dashboard/index.html"],
+      "resources": ["dashboard/index.html"],
       "matches": ["<all_urls>"]
     }
   ]
